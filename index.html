@@ -59,7 +59,7 @@
     <header class="hero">
       <p class="eyebrow">Çizgi Ustası: Renkli Yollar</p>
       <h1>Gizlilik Politikası</h1>
-      <p class="subtitle">Oyunun hangi bilgileri cihazda tuttuğunu ve Google Play satın almalarının nasıl işlendiğini açıklar.</p>
+      <p class="subtitle">Cihaz kayıtları, Play Games, satın almalar, yaş tercihi ve reklam verileri hakkında bilgi edinin.</p>
       <nav class="language" aria-label="Dil / Language">
         <a href="#turkce">Türkçe</a>
         <a href="#english">English</a>
@@ -68,46 +68,66 @@
 
     <article id="turkce" lang="tr">
       <h2>Türkçe</h2>
-      <p><strong>Çizgi Ustası: Renkli Yollar</strong>, bulmaca ilerlemesini bu cihazda saklar. Oyun hesabı, çevrimiçi eşleştirme, bulut kayıt/eşitleme, oyun ilerlemesini işleyen sunucu veya oyun analitiği kullanılmaz. Satın alma doğrulama ve iade denetimi için sınırlı bir NyberTech Cloud hizmeti kullanılır.</p>
+      <p>Çizgi Ustası: Renkli Yollar, ilerlemeyi cihazda saklar. İsteğe bağlı Google Play Games bağlantısı ile bölüm, yıldız, XP, başarı ve alınmış oyun ödüllerinin işaretleri Google'ın Kaydedilen Oyunlar hizmetinde saklanarak aynı Play Games hesabındaki cihazlar arasında eşitlenebilir. Play Games oyuncu kimliği hesabı tanımak ve farklı hesapların kayıtlarını ayırmak için kullanılır. Altın bakiyesi, satın alma kayıtları ve oyun tercihleri bu bulut kaydına dahil edilmez. Bulut eşitlemesi bağlantı ve Google hizmetlerinin kullanılabilirliğine bağlıdır; yerel verileri silmek Google'daki bulut kaydını silmez. Satın alma doğrulaması ve iade denetimi için NyberTech'in satın alma doğrulama hizmeti kullanılır.</p>
 
-      <h3>Cihazda saklanan oyun bilgileri</h3>
-      <p>Bölüm ilerlemesi, yıldızlar, XP, altın, görev durumu ve oyun tercihleri cihazınızdaki uygulama alanında saklanır. Bu oyun kayıtları NyberTech sunucusuna gönderilmez. İlerlemeyi oyun içindeki yerel veri silme seçeneğiyle, Android uygulama ayarlarından verileri temizleyerek veya oyunu kaldırarak silebilirsiniz; bu işlemler ilerlemenizi kaybettirebilir.</p>
+      <h3>Cihazda saklananlar</h3>
+      <p>Bölüm ilerlemesi, yıldızlar, XP, altın, görevler ve oyun tercihleri cihazdaki yerel kayıtta tutulur. Oyun analitiği kullanılmaz. Uygulama verilerini Ayarlar içinden silebilir, Android ayarlarından uygulama verilerini temizleyebilir veya oyunu kaldırabilirsiniz; bu işlemler yerel ilerlemeyi silebilir.</p>
 
       <h3>Google Play satın almaları</h3>
-      <p>Satın alma sırasında ürün kimliği, miktar, Google Play satın alma belirteci  satın almayı doğrulamak, doğru ürünü vermek ve Google Play'e teslimi bildirmek için NyberTech'in Cloud hizmetine gönderilir. Hizmet bilgileri Google Play Developer API ile doğrular. Ham belirteç istek sırasında işlenir ve hizmet veritabanına yazılmaz. Oyun ilerlemesi, yıldızlar, XP, görevler ve altın bakiyesi Cloud'a gönderilmez. İade denetiminde Google Play sipariş numarası, ürün kimliği ve satın alma belirtecinin tek yönlü özeti NyberTech doğrulayıcısına gönderilerek Google Play'deki sipariş durumu sorgulanır. Uygulama, belirtecin tek yönlü özetini, ürün/miktar bilgisini ve sipariş numarasını yalnızca cihazda saklar. İade edilen altın mevcut bakiyeden düşülür; eksik kalan miktar gelecekteki oyun içi altın ödüllerinden tahsil edilir. İade edilen reklam kaldırma hakkı kaldırılır. İade denetimi uygulama açıldığında en çok 12 saatte bir yapılır ve Google Play'in iptal kayıtları 30 günle sınırlıdır. Satın almaları Mağaza bölümünden geri yükleyebilirsiniz.</p>
-      <p>Cloud sağlayıcısının standart ağ ve güvenlik kayıtlarında istek zamanı, hata durumu ve bağlantı tanılama bilgileri gibi teknik üst veriler oluşabilir. Hizmet kodu ham satın alma belirtecini veya oyun ilerlemesini ayrıca kaydetmez.</p>
+      <p>Satın alma sırasında ürün kimliği, miktar ve Google Play satın alma belirteci, satın almanın geçerli olduğunu doğrulamak için NyberTech'in satın alma doğrulama hizmetine gönderilir. Hizmet bu bilgileri Google Play Developer API aracılığıyla Google ile doğrular. Doğrulama başarılı olduktan sonra uygulama ürünü verir ve Google Play Billing üzerinden teslimatı tamamlar. Ham satın alma belirteci doğrulama isteği sırasında işlenir; hizmette bir veritabanına yazılmaz. İade denetiminde Google Play sipariş numarası, ürün kimliği ve satın alma belirtecinin tek yönlü özeti hizmete gönderilerek Google Play'deki sipariş durumu sorgulanır. Uygulama, yinelenen altın teslimini önlemek ve iade denetimi yapmak için satın alma belirtecinin tek yönlü özetini, ürün/miktar bilgisini ve sipariş numarasını yalnızca cihazda saklar. Oyun ilerlemesi, yıldızlar, XP, görevler veya altın bakiyesi bu hizmete gönderilmez. İade edilen altın önce mevcut bakiyeden düşülür; bakiyede yeterli altın yoksa kalan miktar sonraki oyun içi altın ödüllerinden düşülür. Reklam kaldırma hakkı Google Play satın alma durumuyla geri yüklenir ve iade edilmişse kaldırılır. İade denetimi uygulama açıldığında ve satın almalar geri yüklendiğinde yapılır; Google Play'in iptal edilmiş satın alma listesi son 30 günlük kayıtları kapsar. Ödeme ve iade kararlarını Google Play yönetir. Satın almaları Mağaza bölümünden geri yükleyebilirsiniz.</p>
 
-      <h3>Reklamlar</h3>
-      <p>Yayın yapılandırması Google Mobile Ads SDK üzerinden AdMob reklamları gösterebilir. SDK; reklam sunumu, ölçümü, tanılama ve dolandırıcılığı önleme amacıyla IP adresi, reklam etkileşimleri, tanılama bilgileri ve reklam kimliği gibi verileri Google ile paylaşabilir. Reklam verileri TLS ile şifrelenir. Oyun ilerlemesi reklam SDK'sına gönderilmez; kişiselleştirilmiş reklamlar kapalı yapılandırılır.</p>
+      <p>Satın alma doğrulama istekleri hizmet sağlayıcısının standart ağ ve güvenlik kayıtlarında istek zamanı, hata durumu ve bağlantı tanılama bilgileri gibi teknik üst veriler oluşturabilir. Bu kayıtlar oyun ilerlemesini veya ham satın alma belirtecini uygulama kodu tarafından ayrıca kaydetmez.</p>
 
-      <h3>Destek için e-posta</h3>
-      <p>Bize kendiniz e-posta göndermeyi seçerseniz, mesajınız ve ekleriniz yanıt verebilmemiz için <a href="mailto:nybertech@gmail.com">nybertech@gmail.com</a> adresine iletilir. Oyun ilerlemeniz e-postaya kendiliğinden eklenmez.</p>
+      <h3>İlk açılışta yaş tercihi · 0.1.19</h3>
+      <p>İsteğe bağlı doğum yılı yalnızca cihazda yaş grubunu belirlemek için kullanılır. Yıl saklanmaz ve gönderilmez. Yaş grubu sonucu veya atlama tercihi ile varsa reklam izni bu kurulumda, yedekleme dışında tutulur. Yerel verileri sildiğinizde önceki seçimler kaldırılır ve reklam erişimi kapatılır. Bu adımı atlayarak da oynayabilirsiniz. İzin veren yetişkinler Ayarlar > Gizlilik ve güvenlik > Gizlilik tercihleri bölümünden iznini geri çekebilir. Çocuklar, yaşı belirsiz kullanıcılar, bu adımı atlayanlar ve izin vermeyenler için Yandex reklamları başlatılmaz.</p>
+
+      <h3>Reklamlar ve reklam verileri · 0.1.19</h3>
+      <p>Yalnızca yetişkin olduğunu belirten ve ayrıca izin veren kullanıcılara Yandex Mobile Ads SDK ile banner, her beşinci bölümün ilk tamamlanışında geçiş ve isteğe bağlı ödüllü reklamlar sunulabilir. Reklam kaldırma hakkı banner ve geçiş reklamlarını kapatır. Ödüllü videolar isteğe bağlıdır. Bu işlem Yandex ile ağ bağlantısı kurar. Bağlantı sırasında IP adresi ve teknik istek bilgileri işlenebilir. Reklam kimliği izni kaldırılmıştır. Konum takibi ve reklam analitiği kapalıdır. Kişiselleştirme onayı verilmez ve yaş kısıtlaması uygulanır. Reklam isteğine oyun kaydı veya satın alma verisi eklemeyiz. <a href="https://yandex.com/legal/confidential/">Yandex</a> · <a href="https://policies.google.com/privacy">Google</a></p>
+
+      <h3>Eski sürümler</h3>
+      <p>Reklamların işleyişi yüklü sürüme bağlıdır. Önceki bazı Yandex sürümlerinde reklam kimliği izni bulunur ve yeni karşılama ekranı yoktur. Google AdMob kullanan sürümler reklam, analiz ve sahtekârlığı önleme amacıyla IP adresi ve bundan tahmin edilebilen yaklaşık konumu, cihaz kimliklerini, etkileşimleri, kilitlenme kayıtlarını ve tanılama verilerini toplayıp Google ile paylaşabilir. Desteklenen sürümlerde Google Play Games otomatik platform girişi deneyebilir. Bulut kaydı isteğe bağlıdır.</p>
+
+      <h3>Destek</h3>
+      <p>Bize e-posta göndermeyi seçerseniz, gönderdiğiniz mesaj ve ekler yanıt verebilmemiz için <a href="mailto:nybertech@gmail.com">nybertech@gmail.com</a> adresine iletilir. Oyun ilerlemesi bu e-postaya kendiliğinden gönderilmez.</p>
+
+      <h3>Verileriniz ve silme talepleri</h3>
+      <p>Google, Play hesabı ve işlem kayıtlarını kendi politikaları kapsamında yönetir. Bulut kaydınızı Google Play Games profilinden silebilirsiniz. İlerlemeyi silmek satın alımları iptal etmez. NyberTech’in tuttuğu verilere erişmek veya bunların silinmesini istemek için oyunun adını ve talebinizi <a href="mailto:nybertech@gmail.com">nybertech@gmail.com</a> adresine gönderin. Parola veya kart bilgisi göndermeyin. Yazışmalar yalnızca talebi karşılamak ve yasal yükümlülükleri yerine getirmek için gerekli süre boyunca saklanır. Hizmet sağlayıcıları ülkeniz dışında veri işleyebilir. Kendi kayıtları için kendi saklama ve silme kuralları geçerlidir.</p>
 
       <h3>Politika güncellemeleri</h3>
       <p>Gizlilik uygulamalarında veya oyunda değişiklik olduğunda bu sayfayı güncelleriz. Güncel metin her zaman bu adreste yayımlanır.</p>
-      <span class="updated">Son güncelleme: 2 Kasım 2026</span>
+      <span class="updated">Son güncelleme: 24 Aralık 2026</span>
     </article>
 
     <article id="english" lang="en">
       <h2>English</h2>
-      <p><strong>Line Master: Color Paths</strong> stores puzzle progress on this device. It does not use a game account, online matchmaking, cloud saves/sync, a server that processes game progress, or gameplay analytics. A limited NyberTech Cloud service is used for purchase verification and refund checks.</p>
+      <p>Line Master: Color Paths stores progress on this device. If you connect Google Play Games, level progress, stars, XP, achievements, and claimed reward markers can be stored through Google's Saved Games service and synchronized between devices using the same Play Games account. The Play Games player ID identifies the linked account and separates saves belonging to different accounts. Gold balances, purchase records, and game settings are not included in this cloud save. Sync depends on connectivity and availability of Google's services; deleting local data does not delete the cloud save. NyberTech's purchase verification service is used to verify purchases and check refunds.</p>
 
-      <h3>Game information stored on your device</h3>
-      <p>Level progress, stars, XP, gold, quest status, and game preferences are stored in the app's local storage on your device. These game records are not sent to a NyberTech server. You can delete local progress using the in-game local-data deletion option, by clearing the app's storage in Android settings, or by uninstalling the game; these actions may erase your progress.</p>
+      <h3>Stored on this device</h3>
+      <p>Level progress, stars, XP, gold, quests, and game preferences are kept in local app storage. The game does not use gameplay analytics. You can delete local progress from Settings, clear the app's storage in Android settings, or uninstall the game; these actions may erase local progress.</p>
 
       <h3>Google Play purchases</h3>
-      <p>At purchase time, the product ID, quantity, Google Play purchase token are sent to NyberTech's Cloud service to verify the purchase, grant the correct item, and notify Google Play that delivery is complete. The service verifies this with Google through the Google Play Developer API. The raw token is processed during the request and is not written to a service database. Game progress, stars, XP, quests, and the gold balance are not sent to Cloud. For refund checks, the Google Play order ID, product ID, and one-way purchase-token digest are sent to NyberTech's verifier to check the order state with Google Play. The app stores the token digest, product/quantity, and order ID only on this device. Refunded gold is removed from the current balance; any shortfall is deducted from future in-game gold rewards. Refunded ad-removal access is revoked. Refund checks run when the app opens, no more than once every 12 hours; Google Play's voided-purchase records cover the past 30 days. Purchases can be restored from the Shop.</p>
-      <p>Standard Cloud provider security logs may contain technical request metadata such as request time, error status, and connection diagnostics. The service code does not separately record raw purchase tokens or game progress.</p>
+      <p>At purchase time, the product ID, quantity, and Google Play purchase token are sent to NyberTech's purchase verification service to check that the purchase is valid. The service checks this information with Google through the Google Play Developer API. After verification, the app grants the item and completes delivery through Google Play Billing. The raw purchase token is processed during verification and is not written to a service database. For refund checks, the Google Play order ID, product ID, and one-way purchase-token digest are sent to the service so it can check the order status with Google Play. The app stores the one-way token digest, product/quantity, and order ID only on this device. Game progress, stars, XP, quests, and the gold balance are not sent to this service. Refunded gold is first removed from the current balance; any shortfall is deducted from future in-game gold rewards. The ad-removal entitlement is restored from Google Play purchase status and revoked when refunded. Refund checks run when the app opens and when purchases are restored; Google Play's voided-purchase list covers records from the past 30 days. Google Play handles payment and refund decisions. You can restore purchases from the Shop.</p>
 
-      <h3>Ads</h3>
-      <p>The release configuration can show AdMob ads through the Google Mobile Ads SDK. For ad delivery, measurement, diagnostics, and fraud prevention, the SDK may share with Google the IP address, ad interactions, diagnostics, and identifiers such as the advertising ID. Advertising data is encrypted in transit with TLS. Game progress is not sent to the ad SDK, and personalized advertising is configured as disabled.</p>
+      <p>Purchase verification requests may create standard network and security metadata in service-provider logs, such as request time, error status, and connection diagnostics. The app's service code does not separately record game progress or raw purchase tokens.</p>
 
-      <h3>Email support</h3>
-      <p>If you choose to email us, your message and attachments are sent to <a href="mailto:nybertech@gmail.com">nybertech@gmail.com</a> so we can respond. Your game progress is not attached to the email automatically.</p>
+      <h3>First launch · 0.1.19</h3>
+      <p>The optional birth year is used only on the device to determine an age group. The year is neither saved nor sent. The age group result or skip choice and any ad permission are stored locally outside backups for this installation. Deleting local data removes prior choices and disables ad access. You may skip this step and still play. Adults can withdraw permission under Settings > Privacy and security > Privacy choices. Yandex ads are not initialized for children or people who skip, decline, or whose age is uncertain.</p>
+
+      <h3>Ads and advertising data · 0.1.19</h3>
+      <p>Only users who indicate they are adults and separately give permission may see Yandex Mobile Ads banners, interstitials on the first completion of every fifth level, and optional rewarded ads. Ad removal disables banners and interstitials. Rewarded videos remain optional. Yandex can process IP addresses and technical request information during the connection. Advertising ID permission is removed. Location tracking and ad analytics are disabled. No personalization consent is granted and age restrictions apply. We do not attach game saves or purchases to ad requests. <a href="https://yandex.com/legal/confidential/">Yandex</a> · <a href="https://policies.google.com/privacy">Google</a></p>
+
+      <h3>Earlier versions</h3>
+      <p>Ad behavior depends on the installed version. Some earlier versions use Yandex with the advertising ID permission and do not have the new welcome screen. Versions using Google AdMob may collect and share IP addresses (which can imply approximate location), device identifiers, interactions, crash logs and diagnostics with Google for advertising, analytics and fraud prevention. Google Play Games may attempt automatic platform sign-in when supported. Cloud save is optional.</p>
+
+      <h3>Support</h3>
+      <p>If you choose to email us, your message and attachments are sent to <a href="mailto:nybertech@gmail.com">nybertech@gmail.com</a> so we can respond. Game progress is not sent to this address automatically.</p>
+
+      <h3>Your data and deletion requests</h3>
+      <p>Google handles Play account and purchase records under its own policies. Delete saved game data through your Google Play Games profile. Deleting progress does not cancel purchases. To request access or deletion of data held by NyberTech, email <a href="mailto:nybertech@gmail.com">nybertech@gmail.com</a> with the name of the game and your request. Never send passwords or payment card details. We use correspondence to resolve the request and retain it only as necessary for support or legal obligations. Providers may process information outside your country. Their retention and deletion policies apply to their records.</p>
 
       <h3>Policy updates</h3>
       <p>We update this page if our privacy practices or the game change. The current text is always available at this address.</p>
-      <span class="updated">Last updated: November 2, 2026</span>
+      <span class="updated">Last updated: December 24, 2026</span>
     </article>
 
     <footer>NyberTech · Çizgi Ustası: Renkli Yollar</footer>
